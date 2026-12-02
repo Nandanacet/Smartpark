@@ -1,0 +1,28 @@
+{
+    "active": {
+        "P02": {
+            "vehicle_number": "KL7658",
+            "entry_time": "2026-12-02T14:20:03"
+        }
+    },
+    "history": [
+        {
+            "vehicle_number": "KL0989",
+            "slot": "P01",
+            "entry_time": "2026-12-02T13:55:35",
+            "exit_time": "2026-12-02T14:21:16",
+            "duration_hours": 0.43,
+            "charged_hours": 1,
+            "fee": 30
+        },
+        {
+            "vehicle_number": "KL8768",
+            "slot": "P01",
+            "entry_time": "2026-12-02T14:25:09",
+            "exit_time": "2026-12-02T14:27:20",
+            "duration_hours": 0.04,
+            "charged_hours": 1,
+            "fee": 30
+        }
+    ]
+}
